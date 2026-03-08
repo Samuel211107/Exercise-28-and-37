@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/28-TheStrongestBeam/">
+    <Project Path="TheStrongestBeam/TheStrongestBeam.csproj" Id="3fb7050e-2aba-44ef-a655-785b29dfba7e" />
+  </Folder>
+  <Folder Name="/37-HorsesInConflict/">
+    <Project Path="HorsesInConflict/HorsesInConflict.csproj" Id="aee56028-e795-43a0-9162-629718a4ae2c" />
+  </Folder>
+</Solution>
